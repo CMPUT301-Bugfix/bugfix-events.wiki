@@ -40,3 +40,19 @@ What will do
 
 TA reviewed the different deliverables that were talked about in First TA Meeting  
 TA also further discussed on the bonus feature in that if accepted and implemented it is a bonus 2% to grade even if group project marked as 100%
+
+## Touchpoint Meeting  
+Date: Feb 17, 2026  
+Topic: Discussion with TA  
+Participants: Brandon, Benson, Bilal, Hudeyfa, Nathan, Terrence, 
+### Meeting Discussion  
+What was done  
+* All user stories completed with ranks (selection of project part 3 was not done)
+
+What will do  
+* Brandon will make CRC mockup
+* Terrence will prototype the user interface
+* Hudeyfa will migrate the stories into Kanban
+
+What was faced
+* Group Members had difficulty in operating the Kanban board in the creation of the user stories due to unfamiliarity with the tool
