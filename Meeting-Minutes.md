@@ -43,7 +43,7 @@ TA also further discussed on the bonus feature in that if accepted and implement
 
 ## Touchpoint Meeting  
 Date: Feb 17, 2026  
-Topic: Finishing Product Backlog & starting other deliverables
+Topic: Finishing Product Backlog & starting other deliverables  
 Participants: Brandon, Benson, Bilal, Hudeyfa, Nathan, Terrence, 
 ### Meeting Discussion  
 What was done  
