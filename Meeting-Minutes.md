@@ -41,7 +41,7 @@ What will do
 TA reviewed the different deliverables that were talked about in First TA Meeting  
 TA also further discussed on the bonus feature in that if accepted and implemented it is a bonus 2% to grade even if group project marked as 100%
 
-## Touchpoint Meeting  
+## Touchpoint Meeting on Initial work 
 Date: Feb 17, 2026  
 Topic: Finishing Product Backlog & starting other deliverables  
 Participants: Brandon, Benson, Bilal, Hudeyfa, Nathan, Terrence  
@@ -56,3 +56,25 @@ What will do
 
 What was faced
 * Group Members had difficulty in operating the Kanban board in the creation of the user stories due to unfamiliarity with the tool
+
+## Touchpoint Meeting on Finishing Part 2
+Date: Feb 19, 2026  
+Topic: Finishing Part 2 deliverables and Management of Part 3  
+Participants: Brandon, Benson, Bilal, Hudeyfa, Nathan, Terrence  
+### Meeting Discussion  
+What was done  
+* Migration of User Stories
+* First Draft of CRC Cards
+* Prototyping of all screens except the ones specific to the administrator
+* Discussed what was to be implemented for project part 3
+* Discussed on how tasks for part 3 will be assigned
+
+What will do  
+* Bilal will start work on the UML digram and adjust CRC cards appropriately 
+* Terrence finish the user interface
+* Brandon will record that tasks that need to be implemented for each user story
+* `Name*` will research how to create a QR code that opens up into a page in an app  
+*person was decided but forgot who it was  
+
+What was faced  
+* Difficulty in deciding how Users and their roles will be implemented specifically with managing users who are multiple roles  
