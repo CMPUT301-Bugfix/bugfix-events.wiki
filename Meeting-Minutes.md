@@ -73,8 +73,19 @@ What will do
 * Bilal will start work on the UML digram and adjust CRC cards appropriately 
 * Terrence finish the user interface
 * Brandon will record that tasks that need to be implemented for each user story
-* `Name*` will research how to create a QR code that opens up into a page in an app  
-*person was decided but forgot who it was  
+* Benson will research how to create a QR code that opens up into a page in an app   
 
 What was faced  
 * Difficulty in deciding how Users and their roles will be implemented specifically with managing users who are multiple roles  
+
+## Touchpoint Meeting on Project Part 3
+Date: Feb 21, 2026  
+Topic: Finishing Part 2 deliverables and Management of Part 3  
+Participants: Brandon, Benson, Bilal, Hudeyfa, Nathan, Terrence  
+### Meeting Discussion
+What was done
+* all Screens for the Storyboard Sequences complete
+* small discussion about the QR code
+* final changes to the part 2 deliverables discussed
+
+  
