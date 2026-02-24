@@ -1,6 +1,5 @@
 Here is the file containing all mockups and storyboarding:
-[CMPUT301BugfixStoryboardMockup.pdf](https://github.com/user-attachments/files/25523525/CMPUT301BugfixStoryboardMockup.pdf)
-
+[CMPUT301BugfixStoryboardMockups1.pdf](https://github.com/user-attachments/files/25526736/CMPUT301BugfixStoryboardMockups1.pdf)
 
 
 
