@@ -88,4 +88,30 @@ What was done
 * small discussion about the QR code
 * final changes to the part 2 deliverables discussed
 
-  
+## TA Meeting Introducing Project Part 3  
+Date: Feb 24, 2026  
+Topic: Deliverables for project part 3  
+Participants: Brandon, Benson, Bilal, Hudeyfa, Nathan, Terrence, Samridhi(TA)  
+### Meeting Discussion   
+
+New Deliverables
+* around 23 stories hitting acceptance tests  
+* UML deliverable 
+* any changes suggested by TA
+* Demo app(okay if there is issues with app) 
+
+Best Practices (need to do)
+* branch GitHub into development and feature branches
+* no dead code (keep codebase clean)
+* cite (including ai citation)
+* javadocs comments for everything (classes, methods, etc)
+* write testcases for most user stories (any that can reasonably be tested)
+
+Needs to be Maintained
+* Meeting Minutes
+* Product Backlog
+* any mockups (with the exception of CRC as UML will act as a replacement)
+
+Clarifications
+* WOW factor examples: calendar, map view, heat map, messaging system (can bring up another option)
+* Notification does not mean a banner notification, having everything in-app is fine
