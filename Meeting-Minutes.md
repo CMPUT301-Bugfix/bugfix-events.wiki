@@ -112,6 +112,25 @@ Needs to be Maintained
 * Product Backlog
 * any mockups (with the exception of CRC as UML will act as a replacement)
 
-Clarifications
+Clarifications  
 * WOW factor examples: calendar, map view, heat map, messaging system (can bring up another option)
 * Notification does not mean a banner notification, having everything in-app is fine
+
+## Part 3 Work Management  
+Date: Mar 1, 2026  
+Participants: Brandon, Bilal, Hudeyfa, Nathan, Terrence  
+### Meeting Discussion  
+What was done  
+- Nathan starting project and connected it to firebase  
+- Created timeline deadlines  
+- Assigned people to Tasks  
+
+What will do  
+- complete the users stories based on sprint by the assignee  
+- basics of the UML be completed ASAP  
+
+What was faced  
+- Bilal had trouble in creating the UML diagram as did not know what to focus on  
+
+
+
