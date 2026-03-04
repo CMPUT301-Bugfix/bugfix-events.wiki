@@ -130,7 +130,34 @@ What will do
 - basics of the UML be completed ASAP  
 
 What was faced  
-- Bilal had trouble in creating the UML diagram as did not know what to focus on  
+- Bilal had trouble in creating the UML diagram as did not know what to focus on 
+
+## TA Meeting, review of part 2
+Date: Mar 3, 2026  
+Participants: Brandon, Benson, Bilal, Hudeyfa, Nathan, Terrence, Samridhi(TA)  
+### Meeting Discussion  
+TA reviewed section 2
+- need to split Storyboard and Sequences
+- Individuals write their progress for meeting minutes
+Plan for WOW factor
+- if time permits we will add a wow factor
+- plan for WOW factor will be commenting to events
+### Member work management
+Brandon
+what was done
+- CRC card first Draft
+- Meeting Discussion Section of meeting minutes
+what will do
+- Events class
+- EventList class
+- EntrantList class
+- matching screens for the classes
+What was faced
+- Figuring the interactions for the different users for the CRC
+
+
+
+  
 
 
 
