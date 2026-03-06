@@ -158,6 +158,12 @@ What will do
 What was faced
 - Figuring the interactions for the different users for the CRC
 
+## Scrum Meeting  
+Date: Mar 6, 2026  
+Participants: Brandon, Benson, Bilal, Hudeyfa, Nathan, Terrence  
+### Meeting Discussion  
+Progress on current work  
+Distributing Sprint 3 work  
 
 
   
