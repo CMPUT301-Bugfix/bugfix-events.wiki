@@ -158,6 +158,20 @@ What will do
 What was faced
 - Figuring the interactions for the different users for the CRC
 
+Terrence:
+What was done
+-storyboard/mockups
+-discussion
+
+What will do 
+-choosing method
+-notifications 
+-clean up mockups re proj 2 feedback
+-update UML
+
+Issues faced
+-figma learning curve
+
 ## Scrum Meeting  
 Date: Mar 6, 2026  
 Participants: Brandon, Benson, Bilal, Hudeyfa, Nathan, Terrence  
