@@ -172,6 +172,17 @@ What will do
 Issues faced
 -figma learning curve
 
+Hudeyfa:
+What was done:
+-Input some User Stories into Kanban
+-Rank the User Stories by priority
+
+What Will Do:
+-Admin Zone Screen and Admin User browsing and deletion screen and functionality
+
+Issues Faced:
+None
+
 ## Scrum Meeting  
 Date: Mar 6, 2026  
 Participants: Brandon, Benson, Bilal, Hudeyfa, Nathan, Terrence  
