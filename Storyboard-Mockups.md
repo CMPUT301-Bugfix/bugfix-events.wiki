@@ -8,3 +8,8 @@ Here is the file containing all mockups and storyboarding:
 
 
 If the pdf is not working for you, the static file is also available here: https://drive.google.com/file/d/1vlU1DTDR2UWi6HSJGnj-1oEk4082PTpe/view?usp=sharing
+
+
+
+UPDATE MAR 10 -- Here is the non-storyboard version of the mockups: 
+[CMPUT301BugfixMockups.pdf](https://github.com/user-attachments/files/25877567/CMPUT301BugfixMockups.pdf)
