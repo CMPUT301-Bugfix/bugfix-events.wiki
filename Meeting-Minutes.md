@@ -190,6 +190,33 @@ Participants: Brandon, Benson, Bilal, Hudeyfa, Nathan, Terrence
 Progress on current work  
 Distributing Sprint 3 work  
 
+## TA Meeting, Finalize Sprint 3  
+Date: Mar 10, 2026  
+Participants: Brandon, Benson, Bilal, Hudeyfa, Nathan, Terrence, Samridhi(TA)  
+### Meeting Discussion  
+TA changes from sprint 2
+- The list view is not prefereable. If the entrant list is very long then it would be very difficult to go to the bottom to select ‘canceled’   entrants.
+- the navigation to other features would be better if they are shown as icons in horizontal bar because currently 4 bars stack on top of each other take half of the screen.  
+
+Deadlines for when everything should be done with Friday as review of code  
+keep in mind to complete documentation, update mockups, create Testcases, and improve the look of UI
+
+### Member work management
+Brandon  
+What was done
+- Entrant list class
+- Event class
+- Screens for navigating as an organizer  
+
+What will do  
+- Documentation (javadocs & kanban) of Event and Main pages  
+- Unit and integration testing of Event classes and Main pages  
+
+What was faced  
+- Really struggled with connecting to the database (Nathan helped and did it for me)  
+- Issues with communication on my end leading to repeated code    
+- Was slow in completing classes leading others to have to wait on me  
+
 
   
 
