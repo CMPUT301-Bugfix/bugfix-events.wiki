@@ -239,6 +239,7 @@ What will do
 - Other 2 User Stories + tests & doc
 
 Nathan Yan 
+
 What was done
 - Sign up / Login using Firebase Authentication
 - Ability to update user information
