@@ -31,6 +31,8 @@ UPDATE MAR 10 -- Here is the non-storyboard version of the mockups:
 > > * [301Bugfix-StoryboardB.pdf](https://github.com/user-attachments/files/25957554/301Bugfix-StoryboardB.pdf)
 > > * [301Bugfix-MockupsC.pdf](https://github.com/user-attachments/files/25957687/301Bugfix-MockupsC.pdf)
 > > * [301Bugfix-StoryboardC.pdf](https://github.com/user-attachments/files/25957690/301Bugfix-StoryboardC.pdf)
+> > * [301Bugfix-MockupsD.pdf](https://github.com/user-attachments/files/25957836/301Bugfix-MockupsD.pdf)
+> > * [3301Bugfix-StoryboardD.pdf](https://github.com/user-attachments/files/25957837/3301Bugfix-StoryboardD.pdf)
 
 
 
