@@ -298,6 +298,8 @@ What was faced
 * firebase confusion
 
 Benson Kung
+
+
 What was done
 * Create unique QR code for each event
 * Implement scanner to scan the QR code and direct it to the event page
