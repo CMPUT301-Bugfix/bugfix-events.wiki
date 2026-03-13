@@ -158,6 +158,14 @@ What will do
 What was faced
 - Figuring the interactions for the different users for the CRC
 
+Bilal:
+What was done:
+- UML
+
+What will do:
+- 3 User Stories
+- Clean up UML
+
 Terrence:
 What was done
 -storyboard/mockups
@@ -216,6 +224,19 @@ What was faced
 - Really struggled with connecting to the database (Nathan helped and did it for me)  
 - Issues with communication on my end leading to repeated code    
 - Was slow in completing classes leading others to have to wait on me  
+
+Bilal 
+What was done
+- User Story 01.01.03
+- Tests and documentation
+
+What was faced
+- Challenges in the UML 
+- Issues in communication
+- Late on completing story due to schedule
+
+What will do 
+- Other 2 User Stories + tests & doc
 
 
   
