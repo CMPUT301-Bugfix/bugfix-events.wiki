@@ -16,7 +16,7 @@ If the pdf is not working for you, the static file is also available here: https
 UPDATE MAR 10 -- Here is the non-storyboard version of the mockups: 
 [CMPUT301BugfixMockups.pdf](https://github.com/user-attachments/files/25877567/CMPUT301BugfixMockups.pdf)
 
-# Project Part 3 Requirements
+# Project Part 3:
 
 > Entire Storyboard with updated screens: 
 > > * [301BugfixEntire-Storyboard.pdf](https://github.com/user-attachments/files/25957228/301BugfixEntire-Storyboard.pdf)
