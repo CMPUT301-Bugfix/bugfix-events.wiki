@@ -273,6 +273,7 @@ What will do
 * Docs and testing for the admin and user classes
 
 Terrence Adams
+
 What was done: 
 * firebase familiarization, draft code for notifications
 What will do:
