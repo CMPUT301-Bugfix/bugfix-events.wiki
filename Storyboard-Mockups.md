@@ -21,7 +21,7 @@ UPDATE MAR 10 -- Here is the non-storyboard version of the mockups:
 > Entire Storyboard with updated screens: 
 > > * [301BugfixEntire-Storyboard.pdf](https://github.com/user-attachments/files/25957228/301BugfixEntire-Storyboard.pdf)
 
-> Side by side comparison of current UI to plan
+>>  Side by side comparison of current UI to plan
 > > * [301Bugfix-SideBySide.pdf](https://github.com/user-attachments/files/25957236/301Bugfix-SideBySide.pdf)
 
 > * Updated Storyboard and Mockups to be separate files. 
