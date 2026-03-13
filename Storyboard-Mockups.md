@@ -19,14 +19,15 @@ UPDATE MAR 10 -- Here is the non-storyboard version of the mockups:
 # Project Part 3 Requirements
 
 > Entire Storyboard with updated screens: 
-> > * [301BugfixEntireStoryboard.pdf](https://github.com/user-attachments/files/25957130/301BugfixEntireStoryboard.pdf)
+> > * [301BugfixEntire-Storyboard.pdf](https://github.com/user-attachments/files/25957228/301BugfixEntire-Storyboard.pdf)
+
 > Side by side comparison of current UI to plan
-> > * [301BugfixsideBySide.pdf](https://github.com/user-attachments/files/25957208/301BugfixsideBySide.pdf)
-
-
+> > * [301Bugfix-SideBySide.pdf](https://github.com/user-attachments/files/25957236/301Bugfix-SideBySide.pdf)
 
 > * Updated Storyboard and Mockups to be separate files. 
-> > * [301Bugfix-MockupsA.pdf](https://github.com/user-attachments/files/25957062/301Bugfix-MockupsA.pdf)
-> > * [301BugfixStoryboardA.pdf](https://github.com/user-attachments/files/25957068/301BugfixStoryboardA.pdf)
+> > * [301Bugfix-MockupsA.pdf](https://github.com/user-attachments/files/25957242/301Bugfix-MockupsA.pdf)
+> > * [301Bugfix-StoryboardA.pdf](https://github.com/user-attachments/files/25957239/301Bugfix-StoryboardA.pdf)
+
+
 
 
