@@ -27,6 +27,8 @@ UPDATE MAR 10 -- Here is the non-storyboard version of the mockups:
 > * Updated Storyboard and Mockups to be separate files. 
 > > * [301Bugfix-MockupsA.pdf](https://github.com/user-attachments/files/25957242/301Bugfix-MockupsA.pdf)
 > > * [301Bugfix-StoryboardA.pdf](https://github.com/user-attachments/files/25957239/301Bugfix-StoryboardA.pdf)
+> > * [301Bugfix-MockupsB.pdf](https://github.com/user-attachments/files/25957552/301Bugfix-MockupsB.pdf)
+> > * [301Bugfix-StoryboardB.pdf](https://github.com/user-attachments/files/25957554/301Bugfix-StoryboardB.pdf)
 
 
 
