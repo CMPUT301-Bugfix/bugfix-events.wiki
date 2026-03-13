@@ -238,6 +238,25 @@ What was faced
 What will do 
 - Other 2 User Stories + tests & doc
 
+Nathan Yan 
+What was done
+- Sign up / Login using Firebase Authentication
+- Ability to update user information
+- Creation and editing of events
+- Ability to add and update a poster using Firebase Storage
+- Ability for a user to join a waitlist
+- Viewing user info as an admin and removing their account
+- Screens for waitlists, organizers, and admin
+
+What was faced
+- Stuggled to setup Firebase Authentication for user signup and especially updating emails / usernames
+- Had to figure out how to save and render and images using Firebase Storage
+
+What will do 
+- Entire UML
+- Viewing entrants on the waitlist as an organizer
+- Test Cases
+
 
   
 
