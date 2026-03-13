@@ -259,7 +259,15 @@ What will do
 - Test Cases
 
 
-  
+Hudeyfa Jimale
 
+What was done
+* Removing user accounts from the admin zone
+* browsing and removing events from the admin zone
+* screens for the event details and event browsing in the admin zone
 
+What was faced
+* Struggles dealing with the firebase
 
+What will do
+* Docs and testing for the admin and user classes
