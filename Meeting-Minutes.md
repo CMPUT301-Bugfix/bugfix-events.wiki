@@ -271,3 +271,21 @@ What was faced
 
 What will do
 * Docs and testing for the admin and user classes
+
+Terrence Adams
+What was done: 
+* firebase familiarization, draft code for notifications
+What will do:
+* edits to storyboard/mockups
+> * split file into smaller multiple files (mockupsA-D, storyboard A-D, with larger storyboard as well)
+* implement notification system (rough working version, includes approximately 7 user stories)
+> * send to all waitlist, chosen, confirmed, cancelled
+> * sample test functionality of notifications 
+> * make plan for full notifcation system (to be implemented for part 4)
+* compare current UI to planned UI with current user stories
+What was faced:
+* communication breakdown
+* timeline rearrangment
+* personal life issues adding difficulty to everything else
+* firebase confusion
+
