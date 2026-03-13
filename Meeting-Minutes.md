@@ -297,3 +297,15 @@ What was faced
 * personal life issues adding difficulty to everything else
 * firebase confusion
 
+Benson Kung
+What was done
+* Create unique QR code for each event
+* Implement scanner to scan the QR code and direct it to the event page
+
+What was faced
+* image not loading
+
+What will do
+* Docs and testing for the QRCode class and scanner
+
+
