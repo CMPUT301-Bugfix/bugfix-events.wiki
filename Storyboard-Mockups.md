@@ -1,4 +1,4 @@
-# PROJECT PART 2:
+# Project Part 2:
 
 Here is the file containing all mockups and storyboarding:
 [CMPUT301BugfixStoryboardMockups1.pdf](https://github.com/user-attachments/files/25526736/CMPUT301BugfixStoryboardMockups1.pdf)
@@ -18,6 +18,15 @@ UPDATE MAR 10 -- Here is the non-storyboard version of the mockups:
 
 # Project Part 3 Requirements
 
+> Entire Storyboard with updated screens: 
+> > * [301BugfixEntireStoryboard.pdf](https://github.com/user-attachments/files/25957130/301BugfixEntireStoryboard.pdf)
+> Side by side comparison of current UI to plan
+> > * [301BugfixsideBySide.pdf](https://github.com/user-attachments/files/25957208/301BugfixsideBySide.pdf)
+
+
+
 > * Updated Storyboard and Mockups to be separate files. 
 > > * [301Bugfix-MockupsA.pdf](https://github.com/user-attachments/files/25957062/301Bugfix-MockupsA.pdf)
 > > * [301BugfixStoryboardA.pdf](https://github.com/user-attachments/files/25957068/301BugfixStoryboardA.pdf)
+
+
