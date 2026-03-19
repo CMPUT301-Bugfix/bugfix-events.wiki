@@ -325,7 +325,7 @@ What was done
 - integration testing of Event classes
 
 What will do  
--  
+-  functionality to manage notification Logs as an admistrator
 
 What was faced  
 - struggles in creating integrated testing 
