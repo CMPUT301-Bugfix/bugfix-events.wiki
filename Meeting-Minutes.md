@@ -309,3 +309,24 @@ What was faced
 What will do
 - Docs and testing for the QRCode class and scanner
 
+## TA Meeting, Demo of Project Part 3  
+Date: Mar 17, 2026  
+Participants: Brandon, Benson, Hudeyfa, Nathan, Terrence, Samridhi(TA)  
+### Meeting Discussion  
+- additional user stories 
+- demo everyone  5  min presentation, 1 min questioning, 1 min setup, 1 min takedown show the most interesting user stories
+
+### Member work management
+Brandon  
+What was done
+- Documentation (javadocs & kanban) of Event and Main pages
+- Documentation for Editing account information  
+ 
+- integration testing of Event classes
+
+What will do  
+-  
+
+What was faced  
+- struggles in creating integrated testing 
+
