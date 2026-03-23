@@ -35,4 +35,7 @@ UPDATE MAR 10 -- Here is the non-storyboard version of the mockups:
 > > * [3301Bugfix-StoryboardD.pdf](https://github.com/user-attachments/files/25957837/3301Bugfix-StoryboardD.pdf)
 
 
+# Project Part 4
 
+Updated Screens to match updated User stories. 
+[301BugfixStoryBoardPART4.pdf](https://github.com/user-attachments/files/26171419/301BugfixStoryBoardPART4.pdf)
