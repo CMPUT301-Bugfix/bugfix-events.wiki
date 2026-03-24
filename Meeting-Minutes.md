@@ -330,3 +330,34 @@ What will do
 What was faced  
 - struggles in creating integrated testing 
 
+## TA Meeting, Part 3 feedback
+Date: Mar 24, 2026  
+Participants: Brandon, Benson, Bilal, Hudeyfa, Nathan, Samridhi(TA)  
+### Meeting Discussion  
+feedback  
+- include the actual image for all the mockups (and link)  
+- make sure to actual make the app look like  
+- if any tests break make sure to fix them for pt 4  
+
+For wow factor  
+- just interactions and threads is insufficient
+- maybe add up votes and down votes
+- thinking of adding messaging (for more wow factor)
+
+For pt 4 demo  
+- practice demo in a lab room
+- can make a back-up video if something goes wrong (will lose marks if need to use it)
+- don't read from the script  
+- show only the coolest features (mainly wow factor)
+
+
+### Member work management
+Brandon  
+What was done  
+- make ability for an admin to view notification log  
+- added frontend for adding a co-organiser to an event  
+
+What Will you do  
+- finish adding ability to co-organizer
+- make testcases to assigned user stories
+
