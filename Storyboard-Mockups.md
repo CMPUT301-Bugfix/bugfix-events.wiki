@@ -43,5 +43,7 @@ UPDATE MAR 10 -- Here is the non-storyboard version of the mockups:
 *NEW MAR 30:
 
  
-<img width="32768" height="18865" alt="301BugfixStoryboardMar30" src="https://github.com/user-attachments/assets/cfd47008-f42a-46d6-bf00-640dabe73e34" />
+<img width="1796" height="3978" alt="menu" src="https://github.com/user-attachments/assets/9189d6dd-1334-4798-a890-6d1ec8871357" />
+
+
 
