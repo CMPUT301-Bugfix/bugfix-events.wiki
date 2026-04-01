@@ -361,3 +361,27 @@ What Will you do
 - finish adding ability to co-organizer
 - make testcases to assigned user stories
 
+## TA Meeting, Last meeting
+Date: Mar 31, 2026  
+Participants: Brandon, Benson, Hudeyfa, Nathan, Samridhi(TA) 
+
+### Meeting Discussion  
+Plan for demo
+- include comment functionality
+- include messaging functionality
+- geolocation
+- Qr code
+- deleting an organiser 
+
+### Member Work Management
+Brandon  
+What was done  
+- code for organizer to invite a user to a private event
+- code for user to accept co-organiser status
+
+What Will you do  
+- testCases for final 2 user stories 
+- Prep for Demo  
+
+What was Faced
+- missreading the Kanban
