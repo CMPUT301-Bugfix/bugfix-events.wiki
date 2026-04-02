@@ -40,10 +40,10 @@ UPDATE MAR 10 -- Here is the non-storyboard version of the mockups:
 >OLD -- Updated Screens to match updated User stories. 
 >*[301BugfixStoryBoardPART4.pdf](https://github.com/user-attachments/files/26171419/301BugfixStoryBoardPART4.pdf)
 
-*NEW MAR 30:
+>NEW -- stroyboard with updated screens
+>*[310BugfixStryboardApril2.pdf](https://github.com/user-attachments/files/26439400/310BugfixStryboardApril2.pdf)
 
- 
-<img width="1796" height="3978" alt="menu" src="https://github.com/user-attachments/assets/9189d6dd-1334-4798-a890-6d1ec8871357" />
+
 
 
 
