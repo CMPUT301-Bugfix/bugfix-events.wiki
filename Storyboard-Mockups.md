@@ -69,7 +69,8 @@ UPDATE MAR 10 -- Here is the non-storyboard version of the mockups:
 <img width="610" height="425" alt="Screenshot 2026-04-02 at 8 12 40 AM" src="https://github.com/user-attachments/assets/12445e2c-f7f7-4819-b475-be6715c6d84f" />
 <img width="824" height="414" alt="Screenshot 2026-04-02 at 8 12 46 AM" src="https://github.com/user-attachments/assets/37177205-8f6a-433e-9449-768e8c04a1f1" />
 <img width="661" height="433" alt="Screenshot 2026-04-02 at 8 08 30 AM" src="https://github.com/user-attachments/assets/c0eac9f8-0e49-4bb2-8073-e963256dc4a8" />
-<img width="657" height="43
-<img width="877" height="429" alt="Screenshot 2026-04-02 at 8 08 45 AM" src="https://github.com/user-attachments/assets/679e46ed-5016-4d34-909c-42184233a4a8" />
-8" alt="Screenshot 2026-04-02 at 8 08 36 AM" src="https://github.com/user-attachments/assets/2228a9bc-7f7c-442a-9bdf-6e36f673e67a" />
+
+<img width="657" height="438" alt="Screenshot 2026-04-02 at 8 08 36 AM" src="https://github.com/user-attachments/assets/8b7ce74c-9b45-4ddf-bb6b-0bdad14c07f8" />
+<img width="877" height="429" alt="Screenshot 2026-04-02 at 8 08 45 AM" src="https://github.com/user-attachments/assets/75adf18c-a303-4986-b2bd-ccf47e62c3a0" />
+
 
