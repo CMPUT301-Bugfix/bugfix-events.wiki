@@ -43,6 +43,8 @@ UPDATE MAR 10 -- Here is the non-storyboard version of the mockups:
 >NEW -- storyboard with updated screens
 >[310BugfixStryboardApril2.pdf](https://github.com/user-attachments/files/26439400/310BugfixStryboardApril2.pdf)
 
+>NEW Individual mockups as images in the wiki -- if the dimensions seem quashed or stretched, refer to the pdf version for the accurte sizing. Some of the photos warped the sizing.
+
 <img width="1124" height="545" alt="Screenshot 2026-04-02 at 7 53 12 AM" src="https://github.com/user-attachments/assets/32366820-37b5-4bfc-aa0a-63a5b2ec88fe" />
 
 <img width="821" height="644" alt="Screenshot 2026-04-02 at 7 53 20 AM" src="https://github.com/user-attachments/assets/0a6b3829-843a-46f0-8658-91e3ff658b8b" />
