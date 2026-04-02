@@ -361,6 +361,21 @@ What Will you do
 - finish adding ability to co-organizer
 - make testcases to assigned user stories
 
+Terrence:
+What was done:
+-I updated storyboard to match new features, added losing notifications and finished the redraw functionality (it was like 4 US I think?)
+-Still need to finish tests but I have some testing done
+
+
+What will do:
+-also format updated mockups and upload those
+-finish the tests and and outstanding documentation I have left
+work on making the app UI match the mockups
+
+What was faced: 
+-tendonitis flare from too much figma! rip my wrist.
+-had some difficulty figuring out what firebase rules to keep and which to change to make sure all existing notification things worked AND new features
+
 ## TA Meeting, Last meeting
 Date: Mar 31, 2026  
 Participants: Brandon, Benson, Hudeyfa, Nathan, Samridhi(TA) 
