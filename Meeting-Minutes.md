@@ -400,3 +400,14 @@ What Will you do
 
 What was Faced
 - missreading the Kanban
+
+Terrence
+What was done
+- private event waitlist notifications
+- storyboard/mockup updates
+
+What will do
+- tests and opt in to notifications
+
+What was faced
+- struggled to write tests, was able to ask for help 
