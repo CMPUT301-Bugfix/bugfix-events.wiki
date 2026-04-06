@@ -388,6 +388,13 @@ What will do
 What was faced
 - struggled to add coorganizer functionality with scuffed code
 
+Hudeyfa
+What will do:
+- Make the UI match the mockups
+
+What was faced:
+-Struggles with XML
+
 ## TA Meeting, Last meeting
 Date: Mar 31, 2026  
 Participants: Brandon, Benson, Hudeyfa, Nathan, Samridhi(TA) 
@@ -437,3 +444,14 @@ What will do
 
 What was faced
 - struggled to write tests, was able to ask for help 
+
+Hudeyfa
+What was done:
+- Making the UI match the mockups
+
+What will do:
+- Make the final additions to the UI match the mockups
+- Complete final user story to remove organizers
+
+What was faced:
+- XML Struggles
