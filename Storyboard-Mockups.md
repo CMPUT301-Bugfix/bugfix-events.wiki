@@ -40,8 +40,11 @@ UPDATE MAR 10 -- Here is the non-storyboard version of the mockups:
 >OLD -- Updated Screens to match updated User stories. 
 >*[301BugfixStoryBoardPART4.pdf](https://github.com/user-attachments/files/26171419/301BugfixStoryBoardPART4.pdf)
 
->NEW -- storyboard with updated screens
+>-- storyboard with updated screens
 >[310BugfixStryboardApril2.pdf](https://github.com/user-attachments/files/26439400/310BugfixStryboardApril2.pdf)
+
+>NEW fully updated storyboard: [301BugfixStoryboardApril6.pdf](https://github.com/user-attachments/files/26518968/301BugfixStoryboardApril6.pdf)
+
 
 >NEW Individual mockups as images in the wiki -- if the dimensions seem quashed or stretched, refer to the pdf version for the accurte sizing. Some of the photos warped the sizing.
 
