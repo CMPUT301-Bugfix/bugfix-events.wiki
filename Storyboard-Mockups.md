@@ -43,8 +43,11 @@ UPDATE MAR 10 -- Here is the non-storyboard version of the mockups:
 >-- storyboard with updated screens
 >[310BugfixStryboardApril2.pdf](https://github.com/user-attachments/files/26439400/310BugfixStryboardApril2.pdf)
 
->NEW fully updated storyboard: [301BugfixFinalStoryboard.pdf](https://github.com/user-attachments/files/26519027/301BugfixFinalStoryboard.pdf)
+>NEW fully updated and final storyboard: 
+[Project 4.pdf](https://github.com/user-attachments/files/26521566/Project.4.pdf)
 
+>NEW Fully updated and final mockups:
+[CMPUT301Bugfix.pdf](https://github.com/user-attachments/files/26521595/CMPUT301Bugfix.pdf)
 
 
 >NEW Individual mockups as images in the wiki -- if the dimensions seem quashed or stretched, refer to the pdf version for the accurte sizing. Some of the photos warped the sizing.
