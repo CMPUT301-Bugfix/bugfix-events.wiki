@@ -376,6 +376,18 @@ What was faced:
 -tendonitis flare from too much figma! rip my wrist.
 -had some difficulty figuring out what firebase rules to keep and which to change to make sure all existing notification things worked AND new features
 
+Nathan
+What was done
+- Ability for admins to view and remove images
+- Ability to add a coorganizer to an event
+- Filtering / Keywords for events
+
+What will do
+- CSV creation
+
+What was faced
+- struggled to add coorganizer functionality with scuffed code
+
 ## TA Meeting, Last meeting
 Date: Mar 31, 2026  
 Participants: Brandon, Benson, Hudeyfa, Nathan, Samridhi(TA) 
@@ -400,6 +412,19 @@ What Will you do
 
 What was Faced
 - missreading the Kanban
+
+Nathan
+What was done
+- CSV creation
+- Private events setting, and hide from all events view
+- Real time Messaging
+
+What will do
+- UML
+
+What was faced
+- had to figure out how to use firebase realtime database
+
 
 Terrence
 What was done
