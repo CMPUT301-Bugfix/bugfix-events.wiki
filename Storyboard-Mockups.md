@@ -73,4 +73,7 @@ UPDATE MAR 10 -- Here is the non-storyboard version of the mockups:
 <img width="50%" alt="Screenshot 2026-04-02 at 8 08 36 AM" src="https://github.com/user-attachments/assets/8b7ce74c-9b45-4ddf-bb6b-0bdad14c07f8" />
 <img width="67%" alt="Screenshot 2026-04-02 at 8 08 45 AM" src="https://github.com/user-attachments/assets/75adf18c-a303-4986-b2bd-ccf47e62c3a0" />
 
+<img width="760" height="378" alt="Screenshot 2026-04-06 at 4 22 33 AM" src="https://github.com/user-attachments/assets/cfd8ecb3-affe-4fde-a923-013379138aa3" />
+
+
 
