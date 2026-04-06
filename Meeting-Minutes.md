@@ -409,6 +409,7 @@ What was done
 What Will you do  
 - testCases for final 2 user stories 
 - Prep for Demo  
+- Update storyboard & connect to user stories
 
 What was Faced
 - missreading the Kanban
