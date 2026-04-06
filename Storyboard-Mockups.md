@@ -47,7 +47,7 @@ UPDATE MAR 10 -- Here is the non-storyboard version of the mockups:
 [Project 4.pdf](https://github.com/user-attachments/files/26521566/Project.4.pdf)
 
 >NEW Fully updated and final mockups:
-[CMPUT301Bugfix.pdf](https://github.com/user-attachments/files/26521595/CMPUT301Bugfix.pdf)
+[CMPUT301Bugfix.pdf](https://github.com/user-attachments/files/26521888/CMPUT301Bugfix.pdf)
 
 
 >NEW Individual mockups as images in the wiki -- if the dimensions seem quashed or stretched, refer to the pdf version for the accurte sizing. Some of the photos warped the sizing.
@@ -69,7 +69,7 @@ UPDATE MAR 10 -- Here is the non-storyboard version of the mockups:
 <img width="463" height="443" alt="Screenshot 2026-04-06 at 5 45 17 AM" src="https://github.com/user-attachments/assets/10bb1a86-4ee7-4741-8109-3ba33e9ce924" />
 <img width="660" height="521" alt="Screenshot 2026-04-06 at 5 44 32 AM" src="https://github.com/user-attachments/assets/a828004c-cce6-47ae-a2f4-a33063c2ca86" />
 <img width="808" height="512" alt="Screenshot 2026-04-06 at 5 44 10 AM" src="https://github.com/user-attachments/assets/d331d027-7971-44ad-8d6b-8d86d1934617" />
-<img width="673" height="514" alt="Screenshot 2026-04-06 at 5 43 24 AM" src="https://github.com/user-attachments/assets/82bd6ecc-ce08-4f27-b992-85ac0743ebd1" />
+<img width="759" height="573" alt="Screenshot 2026-04-06 at 4 38 10 PM" src="https://github.com/user-attachments/assets/25570075-381a-4fd0-84a9-f8785872b0f7" />
 <img width="681" height="521" alt="Screenshot 2026-04-06 at 5 43 09 AM" src="https://github.com/user-attachments/assets/8b6905d9-54b5-4ef0-b3cc-476b98de3a87" />
 <img width="268" height="508" alt="Screenshot 2026-04-06 at 5 42 47 AM" src="https://github.com/user-attachments/assets/8e28f7b2-3d6d-4255-8ee3-016fbf525afa" />
 <img width="268" height="506" alt="Screenshot 2026-04-06 at 5 42 19 AM" src="https://github.com/user-attachments/assets/0a19d5d7-e4f1-4593-9f5f-4a35146194b5" />
